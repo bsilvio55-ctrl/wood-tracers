@@ -1,0 +1,21 @@
+{
+ "version": "0.44.2",
+ "win": {
+  "datei": "Wood-Tracers-Windows.zip",
+  "groesse": 101713950,
+  "sha256": "045ebfb694fffd006925783344a08bd28042fac81a9a135b44f88b4450b7edbc",
+  "teile": [
+   "0.44.2/Wood-Tracers-Windows.zip.1",
+   "0.44.2/Wood-Tracers-Windows.zip.2"
+  ]
+ },
+ "linux": {
+  "datei": "Wood-Tracers-Linux.tar.gz",
+  "groesse": 92163540,
+  "sha256": "d3040b03ced1e73f88e2d3a69cb42fd15022e1b90946f85c94c8f41a3673f572",
+  "teile": [
+   "0.44.2/Wood-Tracers-Linux.tar.gz.1",
+   "0.44.2/Wood-Tracers-Linux.tar.gz.2"
+  ]
+ }
+}
